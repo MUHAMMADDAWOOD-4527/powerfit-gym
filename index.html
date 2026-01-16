@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PowerFit Gym</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/script.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">Power<span>Fit</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+ <section class="hero" id="home">
+  <div class="hero-content">
+
+    <h1 class="hero-title">
+      <span>Build</span>
+      <span>Your</span>
+      <span>Body</span>
+    </h1>
+
+    <p class="hero-subtitle">
+      <span>Train</span>
+      <span>Hard</span>
+      <span>•</span>
+      <span>Stay</span>
+      <span>Healthy</span>
+      <span>•</span>
+      <span>Live</span>
+      <span>Strong</span>
+    </p>
+
+    <a href="#contact" class="btn">Join Now</a>
+
+  </div>
+</section>
+
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-container">
+
+    <!-- LEFT TEXT -->
+    <div class="about-text">
+      <h2>About PowerFit Gym</h2>
+      <p>
+        PowerFit Gym is a modern fitness and wellness center designed to
+        promote a healthy, active, and disciplined lifestyle. We aim to
+        provide a motivating environment where individuals can improve
+        their physical strength, endurance, and overall well-being.
+      </p>
+      <p>
+        Our gym offers professionally designed workout programs including
+        strength training, cardio fitness, yoga, and personalized coaching.
+        Certified trainers guide members with proper techniques to ensure
+        safety and effective results.
+      </p>
+      <p>
+        At PowerFit Gym, we believe fitness is a lifelong commitment that
+        builds confidence, mental strength, and a positive attitude toward
+        life.
+      </p>
+    </div>
+
+    <!-- RIGHT IMAGE CARD -->
+    <div class="about-image"></div>
+
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+ <section class="programs" id="programs">
+  <h2>Our Programs</h2>
+
+  <!-- FIRST LINE -->
+  <div class="program-cards">
+    <div class="program-card prog1"><span>Weight Training</span></div>
+    <div class="program-card prog2"><span>Cardio Fitness</span></div>
+    <div class="program-card prog3"><span>Yoga & Meditation</span></div>
+    <div class="program-card prog4"><span>Strength Training</span></div>
+  </div>
+
+  <!-- SECOND LINE -->
+  <div class="program-cards">
+    <div class="program-card prog5"><span>HIIT Workouts</span></div>
+    <div class="program-card prog6"><span>Functional Training</span></div>
+    <div class="program-card prog7"><span>Pilates</span></div>
+    <div class="program-card prog8"><span>CrossFit</span></div>
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <textarea id="message" placeholder="Your Message"></textarea>
+    <button type="submit" class="btn">Send Message</button>
+    <p id="error"></p>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 PowerFit Gym | Build by Muhammad Dawood Qureshi ❤ 🙌</p>
+</footer>
+
+</body>
+</html>
